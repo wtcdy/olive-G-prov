@@ -72,7 +72,7 @@
   <!-- 月度趋势合并图 -->
   <section class="card" style="margin-bottom:16px;">
     <div class="card-hd"><span>平台事件总量 月度趋势</span><span class="muted">省级 / 城市客户合计</span></div>
-    <div class="card-sub">单纵轴，2026 年 1–11 月逐月。11 月为非完整月（截至 11-15，共 15 天），不可与完整月直接比较高低。</div>
+    <div class="card-sub">单纵轴，2026 年 1–12 月逐月。1–11 月为完整自然月；12 月为 12/1–12/6 共 6 天，<b>为非完整月</b>，不可与完整月直接比较高低。</div>
     <div id="lineCmp" style="height:440px;"></div>
     <div class="callout" id="cmpNote"></div>
   </section>
@@ -106,7 +106,7 @@
         <span class="muted" id="matrixCount"></span>
       </div>
     </div>
-    <div class="card-sub">点击表头排序；点击地图省份可筛选该省客户。8 月、9 月、10 月均为完整自然月（8 月 = 8/1–8/14 前序系统 + 8/15–8/31 归档实测；9 月 = 9/1–9/24 归档 + 9/25–9/30 在线；10 月 = 10/1–10/25 + 10/26–10/31 实测）；11 月为 11/1–11/15 共 15 天，<b>为非完整月</b>（不可与完整月直接比高低）。11 个月全部为实测值，<b>无估算</b>。</div>
+    <div class="card-sub">点击表头排序；点击地图省份可筛选该省客户。1–11 月均为完整自然月（8 月 = 8/1–8/14 前序系统 + 8/15–8/31 归档实测；9 月 = 9/1–9/24 归档 + 9/25–9/30 在线；10 月、11 月为完整自然月，11 月于 12/07 补齐 11/30 后转完整）；<b>12 月为 12/1–12/6 共 6 天，为非完整月</b>（不可与完整月直接比高低）。各月均为实测值，<b>无估算</b>。</div>
     <div class="table-wrap">
       <table id="matrixTable">
         <thead><tr id="matrixHead"></tr></thead>
